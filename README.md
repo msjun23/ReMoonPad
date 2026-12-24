@@ -2,6 +2,10 @@
   <img src="assets/remoonpad-icon.png" width="96" height="96" alt="ReMoonPad 앱 아이콘" />
 </p>
 
+<p align="center">
+  <strong>한국어</strong> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
 <h1 align="center">ReMoonPad <span lang="ko">· 리문 패드</span></h1>
 
 <p align="center">
